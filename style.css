@@ -1,0 +1,255 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to right, #1e003e, #3a0ca3);
+  color: #e0e0e0;
+}
+
+header {
+  background: #10002b;
+  color: #e0e0e0;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+section {
+  padding: 10px 0px;
+  max-width: 900px;
+  margin: auto;
+}
+#projects {
+  padding-bottom: 100px; /* Add more space below the Projects section */
+}
+
+#contact {
+  padding-top: 100px; /* Optional: Add space above Contact section */
+}
+
+
+
+h2 {
+  border-bottom: 2px solid #a084dc;
+  padding-bottom: 5px;
+  color: #f0e6ff;
+  text-align: center;
+}
+
+ul {
+  list-style-type: disc;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+}
+
+ input, textarea {
+  padding: 15px;
+  width: 70%;          
+  font-size: 16px;
+  border: 1px solid #a084dc;
+  background-color: #2e1a47;
+  color: #fff;
+  border-radius: 5px;
+}
+
+input {
+  height: 20px;
+}
+
+textarea {
+  height: 50px;
+  resize: vertical; 
+}
+
+form button {
+  width: 120px;  
+  height: 40px;  
+  font-size: 16px;
+  font-weight: bold;
+  background: linear-gradient(to right, #8e44ad, #6c2dc7);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  box-shadow: 0 0 10px rgba(140, 82, 255, 0.4);
+  transition: transform 0.3s, box-shadow 0.3s;
+margin-left: 25px;
+margin-top: 15px;
+}
+
+form button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 15px rgba(140, 82, 255, 0.6);
+}
+
+
+
+.socials {
+    text-align: center;
+  margin-top: 20px;
+  margin-left: 25px;
+}
+.socials a {
+  font-size: 25px; 
+  margin: 0 7px;
+  color: white;
+  transition: transform 0.2s;
+}
+
+.socials a:hover {
+  
+   transform: scale(1.2);
+  color: #a678de;
+}
+
+/* Animations */
+.fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 1s ease-out;
+}
+
+.slide-in {
+  opacity: 0;
+  transform: translateX(-50px);
+  transition: all 1s ease-out;
+}
+
+.show {
+  opacity: 1 !important;
+  transform: translate(0, 0) !important;
+}
+
+/* Responsive */
+@media screen and (max-width: 600px) {
+  header, section {
+    padding: 20px 10px;
+  }
+}
+.resume-btn {
+  background: linear-gradient(to right, #8e44ad, #6c2dc7);
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  font-weight: bold;
+  border-radius: 6px;
+  transition: transform 0.3s, box-shadow 0.3s;
+  box-shadow: 0 0 10px rgba(140, 82, 255, 0.4);
+}
+
+.resume-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 15px rgba(140, 82, 255, 0.6);
+}
+
+.resume-btn i {
+  margin-right: 8px;
+}
+
+.profile-pic {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 15px;
+}
+
+.profile-pic img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #a084dc; /* accent border */
+  box-shadow: 0 0 10px rgba(160, 132, 220, 0.5);
+}
+.skills-icons {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.icon-row {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 15px;
+}
+
+.icon-row i {
+  font-size: 90px;
+  color: #ffffff;
+  transition: transform 0.3s, color 0.3s;
+}
+
+.icon-row i:hover {
+  transform: scale(1.2);
+  color: #a084dc;
+}
+.project-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.project-btn {
+  background: #6c2dc7;
+  color: white;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  box-shadow: 0 4px 10px rgba(160, 132, 220, 0.4);
+}
+
+.project-btn:hover {
+  background: #8e44ad;
+}
+
+/* Sidebar styles */
+.sidebar {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 0;
+  height: 100%;
+  background: #2e1a47;
+  color: white;
+  padding: 30px 0; /* default side padding removed */
+  box-shadow: -4px 0 15px rgba(0, 0, 0, 0.3);
+  overflow-y: auto;
+  transition: width 0.4s ease-in-out;
+  z-index: 1000;
+  visibility: hidden;
+  opacity: 0;
+}
+
+
+/* .sidebar.open {
+  right: 0;
+} */
+.sidebar.open {
+  width: 50%;
+  padding: 30px;
+  visibility: visible;
+  opacity: 1;
+}
+
+.close-btn {
+  position: absolute;
+  top: 15px;
+  right: 25px;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+.sidebar-content img {
+  max-width: 100%;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hareem Javed - Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+<body>
+
+  <!-- Header -->
+ <header class="fade-in">
+  <div class="profile-pic">
+    <img src="mypic1.jpg" alt="Hareem Javed Profile Picture">
+  </div>
+  <h1>Hareem Javed</h1>
+
+    <p>Software Engineering Student | Front-End Developer</p>
+    <p>Email: hareem.javed.se@gmail.com</p>
+    <a href="resume.pdf" download class="resume-btn">
+  <i class="fas fa-download"></i> Download Resume
+</a>
+
+  </header>
+
+  <!-- About -->
+  <section class="about slide-in">
+    <!-- <h2>About Me</h2> -->
+    <p>
+      Hi! I'm a Software Engineering student at Lahore Garrison University with a current CGPA of 3.68 (expected graduation: 2026). I'm passionate about user-centric development and have hands-on experience building frontend websites and OOP-based systems.
+
+In July, I completed a Front-End Development internship at Certura, where I worked on creating responsive and visually appealing interfaces. I'm currently diving into the MERN stack to become a full-stack developer—starting with React, which I'm actively learning.
+
+I love solving real-world problems through code and continuously strive to improve my skills and explore new technologies
+    </p>
+  </section>
+
+  <!-- Skills -->
+  <section class="skills fade-in">
+  <h2>Technical Skills</h2>
+  <div class="skills-icons">
+    <h3>Languages</h3>
+    <div class="icon-row">
+      <i class="fab fa-html5" title="HTML"></i>
+      <i class="fab fa-css3-alt" title="CSS"></i>
+      <i class="fab fa-js" title="JavaScript"></i>
+      <i class="fas fa-code" title="C++"></i>
+      <i class="fab fa-python" title="Python"></i>
+    </div>
+    <p style="margin-top: 15px;"><strong>Tools:</strong> MS Office, VS Code, PyCharm, Android Studio</p>
+  </div>
+</section>
+
+
+  <!-- Projects -->
+  <section class="projects slide-in">
+  <h2>Projects</h2>
+  <div class="project-badges">
+    <button class="project-btn" onclick="openSidebar('todo')">To-Do List</button>
+    <button class="project-btn" onclick="openSidebar('weather')">Weather Dashboard</button>
+    <button class="project-btn" onclick="openSidebar('bookhaven')">Book Haven</button>
+  </div>
+
+  <!-- Project Sidebar -->
+  <div id="projectSidebar" class="sidebar">
+    <span class="close-btn" onclick="closeSidebar()">&times;</span>
+    <div id="sidebarContent" class="sidebar-content">
+      <!-- Dynamic content will be inserted here -->
+    </div>
+  </div>
+</section>
+
+
+  <!-- Contact -->
+  <section class="contact fade-in">
+    <h2>Contact Me</h2>
+   <form>
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+    <div class="socials">
+      <a href="mailto:hareem.javed.se@gmail.com" target="_blank"><i class="fas fa-envelope"></i></a>
+    <a href="https://github.com/Hareem123Javed" target="_blank"><i class="fab fa-github"></i></a>
+    <a href="https://linkedin.com/in/hareem-javed" target="_blank"><i class="fab fa-linkedin"></i></a>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
