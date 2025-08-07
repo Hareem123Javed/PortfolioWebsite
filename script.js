@@ -21,9 +21,9 @@ function openSidebar(project) {
   if (project === "todo") {
     html = `
       <h2>To-Do List</h2>
-      <img src="todo1.png" alt="To-Do List Project Screenshot">
-      <img src="todo2.png" alt="To-Do List Project Screenshot">
-      <img src="todo3.png" alt="To-Do List Project Screenshot">
+      <img src="todo1.PNG" alt="To-Do List Project Screenshot">
+      <img src="todo2.PNG" alt="To-Do List Project Screenshot">
+      <img src="todo3.PNG" alt="To-Do List Project Screenshot">
       <pre>To-Do List Web App!
 Highlights of the Project:
 o Splash screen with “To Do List” title and a notepad icon
@@ -38,8 +38,8 @@ o Simple and clean UI design</pre>
   } else if (project === "weather") {
     html = `
       <h2>Weather Dashboard</h2>
-      <img src="weather1.png" alt="Weather Dashboard Screenshot">
-      <img src="weather2.png" alt="Weather Dashboard Screenshot">
+      <img src="weather1.PNG" alt="Weather Dashboard Screenshot">
+      <img src="weather2.PNG" alt="Weather Dashboard Screenshot">
       <pre>A Dynamic Weather Dashboard!
 Features I Implemented:
 o Search weather by city name
@@ -53,8 +53,8 @@ Tools & Technologies Used:
   } else if (project === "bookhaven") {
     html = `
       <h2>Book Haven</h2>
-      <img src="bookhaven1.png" alt="Book Haven Screenshot">
-      <img src="bookhaven2.png" alt="Book Haven Screenshot">
+      <img src="bookhaven1.PNG" alt="Book Haven Screenshot">
+      <img src="bookhaven2.PNG" alt="Book Haven Screenshot">
       <pre>BookHaven is a web-based platform designed to provide users with easy access to a wide range of books categorized by genre and subject. Users can explore various book categories, read their favorite titles online, or download them for offline reading. The platform offers a smooth and organized interface, making it simple for users to find, access, and enjoy books of their choice.
 
 To enhance user engagement and continually improve the experience, BookHaven includes a feedback form where users can share their thoughts, suggestions, and overall experience with the platform.
